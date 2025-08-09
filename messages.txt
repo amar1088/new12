@@ -1,0 +1,3 @@
+Hello there!
+This is a sample message line.
+You can edit messages.txt to change what gets printed.
